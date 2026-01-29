@@ -1,0 +1,227 @@
+<!doctype html>
+<html>
+<head>
+	<meta charset="UTF-8">
+
+	<!--/ /---- Put your name in the title of the page ----/ /-->
+	<title>Krithika | Portfolio</title>
+	
+	<!--/ /-------- Normalize CSS --------/ /-->
+	<link href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.min.css" rel="stylesheet">
+	
+	<!--/ /-------- Google Fonts --------/ /-->
+	<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600;700&display=swap" rel="stylesheet">
+	
+	<!--/ /-------- Font Awesome --------/ /-->
+	<link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.8.1/css/all.css" integrity="sha384-50oBUHEmvpQ+1lW4y57PTFmhCaXp0ML5d60M1M7uH2+nqUivzIebhndOJK28anvf" crossorigin="anonymous">
+
+	<!--/ /-------- Your Styles --------/ /-->
+	<link href="styles.css" rel="stylesheet">
+
+	<!--/ /---Put a short description for your site below. 20 words or less---/ /-->
+	<meta name="description" content="Full-stack developer specializing in serverless functions, cloud storage, and modern web design.">>
+
+	<!--/ /-------- Needed For Mobile Devices --------/ /-->
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+
+</head>
+
+<body>
+	
+    <!-- ------------------------------------------------------
+    The site is designed to be mobile first. The wrapper elements
+	are in place for when you get to desktop size to contain the 
+	content.
+    ------------------------------------------------------- -->
+    
+	<header class="primary">
+        <div class="wrapper">
+            
+			<div class="logo-container">
+				<h1>Krithika<br>Portfolio</h1>
+
+				<!-- ------------------------------------------------------
+				Note that the image of the logo is linked to the home page.
+				------------------------------------------------------- -->
+				<a href="index.html"><img src="https://dummyimage.com/175/2d5f8d/fff&text=K" alt="logo image" id="logo"></a>
+			</div>
+            
+            
+			<!-- ------------------------------------------------------
+            The navigation here is linking to the sections further down
+            the page.
+            ------------------------------------------------------- -->
+			<nav id="mainnav">
+            	<ul>
+                	<li><a href="#work">Work</a></li>
+                    <li><a href="#about-contact">About</a></li>
+                    <li><a href="#about-contact">Contact</a></li>
+                </ul>
+            </nav>
+            
+        </div>
+        
+    </header>
+    
+    <!-- ------------------------------------------------------
+    This is the work section, which has two parts: the featured
+	section and the projects section.
+    ------------------------------------------------------- -->
+    
+    <section id="work">
+   		<div class="wrapper">
+        	<h2>Featured Project: Serverless Joke API</h2>
+        	<section class="featured">
+                <article>
+                	<!-- ------------------------------------------------------
+                    Link the image below to the detail page for this project.
+                    Use the page.html file to make that page. Also link the 
+                    anchor tag in the paragraph below to the same page.
+                    ------------------------------------------------------- -->
+                	<a href="#"><img src="https://dummyimage.com/510x300/2d5f8d/fff&text=Serverless+Function" alt="image"></a>
+                </article>
+                
+                <article>
+                	<h3>Serverless Function as a Service</h3>
+                    <h4>Challenge Statement</h4>
+                    <p>Create a cloud-based serverless function that responds to HTTP requests and returns dynamic content. The solution needed to be scalable, lightweight, and easily deployable.</p>
+                    <p><strong>Solution:</strong> Built a Python AWS Lambda-compatible function that returns random jokes on GET requests. Deployed using a FaaS (Function as a Service) framework.</p>
+                    <p><a href="#joke-section">Try it out below</a></p> 
+                </article>
+            </section> <!-- end row -->
+            
+            
+            <!-- ------------------------------------------------------
+            The projects section is for additional projects. I put four in
+			here, but it could be more, or less. You just have to pay
+			attention to how they wrap, and how many you want per row.
+            
+            Note that each image should be linked to the page with more
+            detailed information about that project. You can use a copy of
+            page.html to create those pages.
+            ------------------------------------------------------- -->
+            
+            <section class="projects">
+            
+            	<article>
+                	<h3>Cloud Storage Integration</h3>
+                	<a href="#"><img src="https://dummyimage.com/340x200/2d5f8d/fff&text=Supabase" alt="image"></a>
+                    <p><strong>Role:</strong> Full Stack Developer</p>
+                    <p><strong>Description:</strong> Integrated Supabase for cloud-based object storage. Supports image uploads and retrieval with public URLs.</p>
+                </article>
+                
+                <article>
+                	<h3>Portfolio Website</h3>
+                	<a href="#"><img src="https://dummyimage.com/340x200/2d5f8d/fff&text=Web+Design" alt="image"></a>
+                    <p><strong>Role:</strong> Designer & Developer</p>
+                    <p><strong>Description:</strong> Responsive portfolio website built with HTML/CSS following mobile-first design principles.</p>
+                </article>
+                
+                <article>
+                	<h3>API Development</h3>
+                	<a href="#"><img src="https://dummyimage.com/340x200/2d5f8d/fff&text=API" alt="image"></a>
+                    <p><strong>Role:</strong> Backend Developer</p>
+                    <p><strong>Description:</strong> RESTful API development with Python and serverless architecture for scalable applications.</p>
+                </article>
+				
+				<article>
+                	<h3>Database Design</h3>
+                	<a href="#"><img src="https://dummyimage.com/340x200/2d5f8d/fff&text=Database" alt="image"></a>
+                    <p><strong>Role:</strong> Database Engineer</p>
+                    <p><strong>Description:</strong> Designed and implemented database schemas for cloud-based applications using modern tools.</p>
+                </article>
+            
+            </section><!-- end row -->
+            
+        </div> <!-- end work wrapper -->
+    </section>
+    
+    
+    <!-- ------------------------------------------------------
+    This is the about and contact section. The links in the main
+    navigation link to this section. 
+    ------------------------------------------------------- -->
+    
+    <section id="about-contact" class="secondary">
+   		<div class="wrapper">
+        	
+			<div class="profile-photo">
+            	<img src="https://dummyimage.com/260/2d5f8d/fff&text=Profile" alt="profile photo">
+            </div>
+			
+            <article>
+				<h2>About Me</h2>
+				<p>I'm a full-stack developer passionate about building scalable cloud applications. Specializing in serverless architecture, object storage, and responsive web design. I love combining technical innovation with clean, efficient code.</p>
+				<h3>Skills</h3>
+				<p>Python, JavaScript, HTML/CSS, AWS Lambda, Supabase, Cloud Storage, API Development, Database Design, Git, and modern web frameworks.</p>
+			</article> 
+
+            <article>
+                <div id="joke-section" style="background: #2d5f8d; padding: 20px; border-radius: 8px; color: white;">
+                    <h3>Get a Random Joke</h3>
+                    <p id="joke-display" style="font-style: italic; margin: 15px 0;">Loading...</p>
+                    <button id="joke-button" style="background: #fff; color: #2d5f8d; padding: 10px 20px; border: none; border-radius: 5px; cursor: pointer; font-weight: bold;">Get Another Joke</button>
+                </div>
+            </article>
+                
+			<article>
+				<h2>Contact Me!</h2>
+				<p>I'm always interested in discussing new projects and opportunities. Feel free to reach out!</p>
+
+				<!-- ------------------------------------------------------
+				Be sure to encode your email address at this site, so you 
+				don't get spam. http://wbwip.com/wbw/emailencoder.html
+				------------------------------------------------------- -->
+
+				<p><i class="fa fa-envelope" aria-hidden="true"></i> <a href="mailto:&#107;&#114;&#105;&#116;&#104;&#105;&#107;&#097;&#064;&#101;&#120;&#097;&#109;&#112;&#108;&#101;&#046;&#099;&#111;&#109;">krithika@example.com</a><br>
+				<i class="fa fa-phone" aria-hidden="true"></i> (555) 123-4567</p>
+
+				<!-- ------------------------------------------------------
+				You can see here that I have included font-awesome. It is used
+				to create the icons above and below. You can go to the font-awesome
+				website to see the available icons and swap some out.
+				------------------------------------------------------- -->
+
+				<p class="social">
+					<a href="https://github.com" target="_blank"><i class="fab fa-github"></i></a>
+					<a href="https://linkedin.com" target="_blank"><i class="fab fa-linkedin"></i></a> 
+					<a href="https://twitter.com" target="_blank"><i class="fab fa-twitter-square"></i></a>
+				</p>
+			</article>
+                   
+        </div>
+    </section>
+    
+    
+    <!-- ------------------------------------------------------
+    The footer section is not doing much on this page. Add more
+    content if necessary.
+    ------------------------------------------------------- -->
+    <footer class="primary">
+    	<div class="wrapper">
+        	<p class="centered">&copy; 2026 Krithika | All rights reserved</p>
+        </div>
+    </footer>
+
+    <script>
+        // Load a joke when the page loads
+        function loadJoke() {
+            fetch('/api/joke')
+                .then(response => response.json())
+                .then(data => {
+                    document.getElementById('joke-display').textContent = data.joke;
+                })
+                .catch(error => {
+                    document.getElementById('joke-display').textContent = 'Why don\'t skeletons fight each other? They don\'t have the guts!';
+                });
+        }
+
+        // Event listener for the button
+        document.getElementById('joke-button').addEventListener('click', loadJoke);
+
+        // Load joke on page load
+        window.addEventListener('load', loadJoke);
+    </script>
+
+</body>
+</html>
